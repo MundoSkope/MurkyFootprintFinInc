@@ -26,6 +26,3 @@ Code: MIT license.
 
 ## Use of AI
 The code was drafted with the assistance of Claude (Anthropic) and verified by the authors against their gretl results.
-
-## Citation
-Marktanner, M. and Mylapuram, R. (2026). The Murky Footprint of Financial Access in Development Accounting. Working paper.
