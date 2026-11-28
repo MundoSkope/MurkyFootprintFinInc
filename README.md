@@ -1,7 +1,5 @@
 # Replication package: The Murky Footprint of Financial Access in Development Accounting
 
-Marcus Marktanner (Kennesaw State University) and Renesh Mylapuram
-
 Reproduces Tables 2, 3 and 4 of the letter.
 
 ## Contents
