@@ -1,0 +1,5 @@
+Outcome,Within,Gap (country mean),Between (sum)
+ln(output per worker),0.090*** (0.031),0.736*** (0.085),0.826*** (0.076)
+TFP term (T),0.165 (0.112),0.610*** (0.158),0.775*** (0.135)
+Capital deepening (C),-0.088 (0.102),-0.044 (0.146),-0.132 (0.123)
+Human capital (H),0.013* (0.007),0.170*** (0.026),0.183*** (0.026)
